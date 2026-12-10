@@ -1,1 +1,7 @@
 # Åpne punkter
+
+- [ ] 2026-12-10 [product-brief-revision-2](998-2026-12-10-23-09-00-product-brief-revision-2.md) — Decide which module(s) to build for the assignment (professor: Module 1; user leans to Module 4, with 5 as a bonus)
+- [ ] 2026-12-10 [product-brief-revision-2](998-2026-12-10-23-09-00-product-brief-revision-2.md) — Confirm the exact hand-in date
+- [ ] 2026-12-10 [product-brief-revision-2](998-2026-12-10-23-09-00-product-brief-revision-2.md) — Decide how the sensor gets access to the licensed Nord Pool/Volue data (private repo / separate delivery / synthetic demo set; access control if hosted)
+- [ ] 2026-12-10 [product-brief-revision-2](998-2026-12-10-23-09-00-product-brief-revision-2.md) — Decide whether to commit appendix A despite the copyright concern
+- [ ] 2026-12-10 [product-brief-revision-2](998-2026-12-10-23-09-00-product-brief-revision-2.md) — Resume the brief update: success criteria, demo-mode plan, user flow/views, then draft
