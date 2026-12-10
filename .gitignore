@@ -59,3 +59,7 @@ Thumbs.db
 *.swp
 *.swo
 *~
+
+# Private reference material (original PDF/DOCX files and the figures from the app-idea document).
+# Must never be committed: these files stay on this machine only.
+docs/private/
