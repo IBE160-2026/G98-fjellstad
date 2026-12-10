@@ -24,7 +24,7 @@ Then restart the BMAD product brief process to refine the existing brief, buildi
 - `docs/course/sensorveiledning-ibe160-del1.md`: clean markdown of the assessment guide, in Norwegian.
 - `docs/app-idea/draft-ibe160-app-idea.md`: text-only conversion with cleaned headings and a privacy note. Its image links resolve only locally.
 - Appendix A: deliberately kept local only. It's a chapter of the copyrighted course textbook, and its content is already summarised in the brief addendum.
-- These imports are not committed yet.
+- The imports and the memlog update are committed locally as `8e400dd` ("Import assessment guide and app idea as reference docs"). It contains 4 files and nothing from `docs/private/`. It's not pushed yet, because the user wants to look over the app-idea file first.
 - Brief update started. 10 memlog entries (36–45) record:
   - the platform framing: 5 modules in the vision, a subset built for the assignment
   - the validation design for Module 1 (method test + forecast test, using Volue's historical forecast issues)
@@ -41,3 +41,9 @@ Then restart the BMAD product brief process to refine the existing brief, buildi
 - Decide how the sensor gets access to the licensed Nord Pool/Volue data. The options are a private repo, separate delivery, or a synthetic demo set, plus access control if anything is hosted.
 - Decide whether appendix A should be committed despite the copyright concern.
 - Resume the brief update. Then: success criteria, demo-mode plan, user flow and key views, then draft all changes for review.
+- Go through the points raised before the pause:
+  - Claude's view: Module 4 first, framed as the platform's product layer with a pluggable model source, and the deviation from the professor's advice justified in the brief.
+  - Make extra Module 4 views (spreads, arbitrage checker) the bonus, rather than Module 5.
+  - CRPS as a secondary metric.
+  - Whether the repo is private, and what that means for committing a demo extract.
+  - The source of market prices for Module 4, and which Volue forecast to compare against.

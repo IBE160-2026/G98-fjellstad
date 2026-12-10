@@ -5,3 +5,4 @@
 - [ ] 2026-12-10 [product-brief-revision-2](998-2026-12-10-23-09-00-product-brief-revision-2.md) — Decide how the sensor gets access to the licensed Nord Pool/Volue data (private repo / separate delivery / synthetic demo set; access control if hosted)
 - [ ] 2026-12-10 [product-brief-revision-2](998-2026-12-10-23-09-00-product-brief-revision-2.md) — Decide whether to commit appendix A despite the copyright concern
 - [ ] 2026-12-10 [product-brief-revision-2](998-2026-12-10-23-09-00-product-brief-revision-2.md) — Resume the brief update: success criteria, demo-mode plan, user flow/views, then draft
+- [ ] 2026-12-10 [product-brief-revision-2](998-2026-12-10-23-09-00-product-brief-revision-2.md) — Go through the points raised before the pause: Module 4 framing and justification, bonus scope (Module 4 views rather than Module 5), CRPS, repo privacy and the demo extract, the source of market prices and which Volue forecast to use
