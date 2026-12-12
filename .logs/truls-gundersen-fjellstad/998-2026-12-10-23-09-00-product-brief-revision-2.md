@@ -47,3 +47,27 @@ Then restart the BMAD product brief process to refine the existing brief, buildi
   - CRPS as a secondary metric.
   - Whether the repo is private, and what that means for committing a demo extract.
   - The source of market prices for Module 4, and which Volue forecast to compare against.
+
+## 2026-12-12 kl. 17:03 — Truls Gundersen Fjellstad
+
+### Task
+Continue the coaching-path brief update from where we paused. Settle the module choice and the open questions about Module 4's inputs before drafting.
+
+### Plan
+- Work through the open decisions one round at a time and log each in the brief's `.memlog.md`.
+- Draft all brief and addendum changes in one pass once the decisions are in place.
+
+### Result
+- Memlog entries 46–56. No changes to `brief.md` or `addendum.md` yet.
+- **Module choice resolved:** Module 4 (Products & Signals) only, deliberately departing from the professor's Module 1 recommendation. Module 5 is not a bonus. Later extensions run roughly 4 → 5 → 1/2/3.
+- **Module 4 core views:** signal overview, one contract over time, spreads, forward curve, and click-through linking. The arbitrage checker is the only stretch item.
+- **Forecast input:** three Volue forecast models stitched by priority (EC00/12 ensemble → EC monthly → long-term weather-year forecast). They differ in scenario counts, resolutions and issue frequencies.
+- **Stitching:** leaning to random resampling. Whatever method is used must be consistent across all stitched series, using the same issues and the same pairing.
+- **Prices and units:** market prices come through the Volue API, using close prices. UK closing prices are likely only in GBP, so FX conversion is needed.
+- **Repo:** the GitHub repo is public, so licensed Volue data can't be committed.
+- No fixed hand-in date yet; the user is asking the professor about a later delivery.
+
+### Open items
+- Choose the demo-data route for the examiner, given the public repo.
+- Define measurable success criteria for Module 4.
+- Find out how colleagues stitch scenarios across forecast models.
