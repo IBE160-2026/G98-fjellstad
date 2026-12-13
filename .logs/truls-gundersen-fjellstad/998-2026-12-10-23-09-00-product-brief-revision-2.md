@@ -71,3 +71,22 @@ Continue the coaching-path brief update from where we paused. Settle the module 
 - Choose the demo-data route for the examiner, given the public repo.
 - Define measurable success criteria for Module 4.
 - Find out how colleagues stitch scenarios across forecast models.
+
+## 2026-12-13 kl. 22:53 — Truls Gundersen Fjellstad
+
+### Task
+Continue the brief update: demo data for the examiner given the public repo, measurable success criteria, and the core user flow.
+
+### Plan
+- Coaching round on the three topics. Log the decisions in the brief's `.memlog.md`.
+
+### Result
+- Memlog entries 57–62. `brief.md` and `addendum.md` are still unchanged.
+- `gh` is now logged in. It confirms the repo is PUBLIC; the user plans to keep it public through assessment.
+- **Demo mode:** must use real data. Access is limited to approved users through an email allowlist and owner approval, and the owner's Volue key is never exposed. A database stores previously fetched data, and demo mode reads that stored data. Claude's advice: this is feasible and a standard pattern, but demo mode should read a stored snapshot rather than proxy live Volue calls. The brief states only the requirements; the mechanism is decided in architecture.
+- **Success criteria:** to be checkable but not over-specified. No run-time or speed targets. Core flows, automated tests, the user's manual cross-checks, and runnable from the README.
+- **UK:** stays in the first version, with EFA calendar logic.
+- **User flow:** the 5-step core flow is accepted.
+
+### Open items
+- The user should confirm Claude's demo-access advice before drafting.
