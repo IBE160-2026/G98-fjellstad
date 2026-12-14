@@ -13,3 +13,5 @@
 - [x] 2026-12-14 [product-brief-revision-2](998-2026-12-10-23-09-00-product-brief-revision-2.md) — Review the brief + addendum draft, then Finalize (structure/prose review passes, bmad-help) and commit (løst 2026-12-14: approved and committed; Finalize continues in the item below)
 - [x] 2026-12-14 [product-brief-revision-2](998-2026-12-10-23-09-00-product-brief-revision-2.md) — Confirm or reject the constructed no-key dataset (test fixtures + examiner safety net) (løst 2026-12-14: confirmed)
 - [ ] 2026-12-14 [product-brief-revision-2](998-2026-12-10-23-09-00-product-brief-revision-2.md) — Finalize the brief: structure + prose review passes on brief.md and addendum.md, then bmad-help (resume Wednesday 2026-12-16)
+- [ ] 2026-12-14 [refleksjonsrapport](997-2026-12-14-23-16-29-refleksjonsrapport.md) — Fullfør refleksjonsrapporten (del 5–7), siste gjennomgang og levering 15.12 (fil: docs/private/refleksjonsrapport.md)
+- [ ] 2026-12-14 [refleksjonsrapport](997-2026-12-14-23-16-29-refleksjonsrapport.md) — Avklar om 2.2 skal endres så den stemmer med 4.1 (erfaring med agentisk programmering)
