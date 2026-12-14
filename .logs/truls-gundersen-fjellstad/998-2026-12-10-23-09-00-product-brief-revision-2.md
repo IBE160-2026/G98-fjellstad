@@ -90,3 +90,36 @@ Continue the brief update: demo data for the examiner given the public repo, mea
 
 ### Open items
 - The user should confirm Claude's demo-access advice before drafting.
+
+## 2026-12-14 kl. 16:07 — Truls Gundersen Fjellstad
+
+### Task
+Confirm demo access. Take in the user's extensions to the app-idea document, including two new private screenshots. Then draft all brief and addendum changes in one pass for review.
+
+### Plan
+- Protect the new screenshots first, then read the saved changes to the idea document.
+- Settle the remaining scope questions, log the decisions in the brief's `.memlog.md`, and draft `brief.md` and `addendum.md`.
+
+### Result
+- **Screenshots protected.** VS Code had saved the pasted screenshots in `docs/app-idea/`, which wasn't ignored. `.gitignore` now ignores images there. The two real screenshots were moved to `docs/private/app-idea-figures/image6.png` and `image7.png`, and the document's links were updated. Verified with `git check-ignore`; nothing private was committed. The user deleted the duplicate copies.
+- **Demo access confirmed.** Demo mode reads only the stored database of real data and never calls Volue with the owner's key. A user with their own Volue key gets live data.
+- **New input from the idea document:**
+  - Module 4 view G: the market price as a percentile of the model outcome space and of past delivered prices.
+  - Module 4 view H: distributions of past delivered prices for contracts and spreads.
+  - Module 5: optimal hedge ratio.
+  - New Module 6: a portfolio management simulator.
+- **Scope:** all of Module 4 is in scope; only the arbitrage checker (E) is a bonus. The build order within Module 4 follows technical dependencies. The later module order is 4, 5, 2, 6, 3, 1 (tentative). The historical sample is chosen by the user, with no regime adjustment.
+- **Draft written** for `brief.md` and `addendum.md`, with memlog entries 63–71 (uncommitted, awaiting review):
+  - six-module platform, with the rationale for Module 4
+  - 5-step user flow and key views A–H
+  - stitching requirement
+  - three data sources (live, demo, constructed) and the demo access requirements
+  - checkable success criteria
+  - staged delivery
+  - data terms
+  - Modules 1, 2, 3, 5 and 6 moved to the addendum, with all existing Module 1 detail kept
+- Also uncommitted: `.gitignore` and the link fixes in `docs/app-idea/draft-ibe160-app-idea.md`.
+
+### Open items
+- The user reviews the brief and addendum draft. Then Finalize: structure and prose review passes, `bmad-help`, and commit.
+- Confirm or reject Claude's addition: a constructed dataset in the repo that powers the tests and lets the app start with no key, as a safety net for the examiner.
