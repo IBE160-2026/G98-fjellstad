@@ -63,3 +63,9 @@ Thumbs.db
 # Private reference material (original PDF/DOCX files and the figures from the app-idea document).
 # Must never be committed: these files stay on this machine only.
 docs/private/
+# Images pasted next to the app-idea document (e.g. by the VS Code markdown editor) are private screenshots too.
+docs/app-idea/*.png
+docs/app-idea/*.jpg
+docs/app-idea/*.jpeg
+docs/app-idea/*.gif
+docs/app-idea/*.webp
