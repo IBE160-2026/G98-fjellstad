@@ -118,8 +118,8 @@ Confirm demo access. Take in the user's extensions to the app-idea document, inc
   - staged delivery
   - data terms
   - Modules 1, 2, 3, 5 and 6 moved to the addendum, with all existing Module 1 detail kept
-- Also uncommitted: `.gitignore` and the link fixes in `docs/app-idea/draft-ibe160-app-idea.md`.
+- **Approved.** The user confirmed the constructed no-key dataset and the Volue terms wording, and approved `brief.md` and `addendum.md` with no changes. The user stated a deadline stance: quality first, the process is not to be shortened for the deadline, and a later deadline will be requested if needed (memlog entries 72–73).
+- Committed locally as 58bd8ee: the brief, addendum, memlog, `.gitignore` and the link fixes in the idea document. Verified that the repo has no image, PDF or Word files in it. Not pushed.
 
 ### Open items
-- The user reviews the brief and addendum draft. Then Finalize: structure and prose review passes, `bmad-help`, and commit.
-- Confirm or reject Claude's addition: a constructed dataset in the repo that powers the tests and lets the app start with no key, as a safety net for the examiner.
+- Finalize the brief, resuming Wednesday 2026-12-16: structure and prose review passes on `brief.md` and `addendum.md`, then `bmad-help` for the next workflow (likely PRD).

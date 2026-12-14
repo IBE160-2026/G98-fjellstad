@@ -1,7 +1,7 @@
 # Åpne punkter
 
 - [x] 2026-12-10 [product-brief-revision-2](998-2026-12-10-23-09-00-product-brief-revision-2.md) — Decide which module(s) to build for the assignment (professor: Module 1; user leans to Module 4, with 5 as a bonus) (løst 2026-12-12: Module 4 only)
-- [ ] 2026-12-10 [product-brief-revision-2](998-2026-12-10-23-09-00-product-brief-revision-2.md) — Confirm the exact hand-in date
+- [x] 2026-12-10 [product-brief-revision-2](998-2026-12-10-23-09-00-product-brief-revision-2.md) — Confirm the exact hand-in date (løst 2026-12-14: likely December; the user says the deadline must not drive the process)
 - [x] 2026-12-10 [product-brief-revision-2](998-2026-12-10-23-09-00-product-brief-revision-2.md) — Decide how the sensor gets access to the licensed Nord Pool/Volue data (private repo / separate delivery / synthetic demo set; access control if hosted) (løst 2026-12-12: repo is public; continued in the demo-data item below)
 - [ ] 2026-12-10 [product-brief-revision-2](998-2026-12-10-23-09-00-product-brief-revision-2.md) — Decide whether to commit appendix A despite the copyright concern
 - [x] 2026-12-10 [product-brief-revision-2](998-2026-12-10-23-09-00-product-brief-revision-2.md) — Resume the brief update: success criteria, demo-mode plan, user flow/views, then draft (løst 2026-12-14: draft written)
@@ -10,5 +10,6 @@
 - [x] 2026-12-12 [product-brief-revision-2](998-2026-12-10-23-09-00-product-brief-revision-2.md) — Define measurable success criteria for Module 4 (løst 2026-12-14: drafted in brief.md)
 - [ ] 2026-12-12 [product-brief-revision-2](998-2026-12-10-23-09-00-product-brief-revision-2.md) — Find out how colleagues stitch scenarios across forecast models (EC00/12 → EC monthly → long-term)
 - [x] 2026-12-13 [product-brief-revision-2](998-2026-12-10-23-09-00-product-brief-revision-2.md) — Confirm Claude's demo-access advice (stored snapshot rather than live API proxy), then draft the brief changes (løst 2026-12-14: confirmed; own Volue key gives live data)
-- [ ] 2026-12-14 [product-brief-revision-2](998-2026-12-10-23-09-00-product-brief-revision-2.md) — Review the brief + addendum draft, then Finalize (structure/prose review passes, bmad-help) and commit
-- [ ] 2026-12-14 [product-brief-revision-2](998-2026-12-10-23-09-00-product-brief-revision-2.md) — Confirm or reject the constructed no-key dataset (test fixtures + examiner safety net)
+- [x] 2026-12-14 [product-brief-revision-2](998-2026-12-10-23-09-00-product-brief-revision-2.md) — Review the brief + addendum draft, then Finalize (structure/prose review passes, bmad-help) and commit (løst 2026-12-14: approved and committed; Finalize continues in the item below)
+- [x] 2026-12-14 [product-brief-revision-2](998-2026-12-10-23-09-00-product-brief-revision-2.md) — Confirm or reject the constructed no-key dataset (test fixtures + examiner safety net) (løst 2026-12-14: confirmed)
+- [ ] 2026-12-14 [product-brief-revision-2](998-2026-12-10-23-09-00-product-brief-revision-2.md) — Finalize the brief: structure + prose review passes on brief.md and addendum.md, then bmad-help (resume Wednesday 2026-12-16)
