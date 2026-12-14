@@ -119,7 +119,8 @@ Confirm demo access. Take in the user's extensions to the app-idea document, inc
   - data terms
   - Modules 1, 2, 3, 5 and 6 moved to the addendum, with all existing Module 1 detail kept
 - **Approved.** The user confirmed the constructed no-key dataset and the Volue terms wording, and approved `brief.md` and `addendum.md` with no changes. The user stated a deadline stance: quality first, the process is not to be shortened for the deadline, and a later deadline will be requested if needed (memlog entries 72–73).
-- Committed locally as 58bd8ee: the brief, addendum, memlog, `.gitignore` and the link fixes in the idea document. Verified that the repo has no image, PDF or Word files in it. Not pushed.
+- Committed locally as 58bd8ee: the brief, addendum, memlog, `.gitignore` and the link fixes in the idea document. Verified that the repo has no image, PDF or Word files in it.
+- Pushed to origin/main at the user's request (75f6b79..35ab9cf, 10 commits including today's brief revision). Checked beforehand that the remote had nothing new and that none of the pushed files were private.
 
 ### Open items
 - Finalize the brief, resuming Wednesday 2026-12-16: structure and prose review passes on `brief.md` and `addendum.md`, then `bmad-help` for the next workflow (likely PRD).
