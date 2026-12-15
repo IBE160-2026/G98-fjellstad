@@ -16,4 +16,7 @@
 - [x] 2026-12-14 [refleksjonsrapport](997-2026-12-14-23-16-29-refleksjonsrapport.md) — Fullfør refleksjonsrapporten (del 5–7), siste gjennomgang og levering 15.12 (fil: docs/private/refleksjonsrapport.md) (løst 2026-12-15: skrevet og strammet inn; levering gjenstår)
 - [x] 2026-12-14 [refleksjonsrapport](997-2026-12-14-23-16-29-refleksjonsrapport.md) — Avklar om 2.2 skal endres så den stemmer med 4.1 (erfaring med agentisk programmering) (løst 2026-12-15)
 - [x] 2026-12-15 [refleksjonsrapport](997-2026-12-14-23-16-29-refleksjonsrapport.md) — Les rapporten en siste gang og lever den på den eksterne plattformen 15.12 (løst 2026-12-15: levert)
-- [ ] 2026-12-15 [product-brief-revision-2](998-2026-12-10-23-09-00-product-brief-revision-2.md) — Run bmad-help and start the next BMAD phase (likely PRD) when the user says go
+- [x] 2026-12-15 [product-brief-revision-2](998-2026-12-10-23-09-00-product-brief-revision-2.md) — Run bmad-help and start the next BMAD phase (likely PRD) when the user says go (løst 2026-12-15: PRD started)
+- [ ] 2026-12-15 [prd-module-4](996-2026-12-15-22-48-59-prd-module-4.md) — Resume PRD discovery (Q11–Q15: outcome-space percentiles/risk measure, C/D time axis and missing closes, stale closes in A, as-of granularity, B comparison date), then draft PRD and Finalize
+- [ ] 2026-12-15 [prd-module-4](996-2026-12-15-22-48-59-prd-module-4.md) — At PRD Finalize: consolidated update of brief.md + brief addendum (H over time; UK Gregorian not EFA, no seasons; DE/AT pre-Oct 2018; Nordic move to Euronext)
+- [ ] 2026-12-15 [prd-module-4](996-2026-12-15-22-48-59-prd-module-4.md) — Verify with Volue data access: DST-awareness of `cet` series; UK `epex min30` €/MWh vs EEX settlement basis (EPEX GB hourly, GBP) and whether a GBP version exists
