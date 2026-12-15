@@ -102,7 +102,7 @@ This module is in different ways focused on presenting the trading signals (mark
 
 ![figure: image5.png](../private/app-idea-figures/image5.png)
 
-- Extending to the signal plots mentioned above, both on individual products and the spreads, I would like to also see the historical delivery price outcomes for a user defined historical sample period. I attach one example that I've seen that kind of does this. Again, just a rough example to communicate my idea, but it makes sense to present in close relation to the signal plots.
+- Extending to the signal plots mentioned above, both on individual products and the spreads, I would like to also see the historical delivery price outcomes for a user defined historical sample period. I attach one example that I've seen that kind of does this. Again, just a rough example to communicate my idea, but it makes sense to present in close relation to the signal plots. An additional way I would like to see this is not only as distribution, but also its developemnt across time, to pick up if there are any evident trends. Both views are potentially very useful.
 
 ![figure: image7.png](../private/app-idea-figures/image7.png)
 
