@@ -1,6 +1,6 @@
 ---
 title: "Addendum: Power Market Insight Platform"
-status: draft
+status: final
 created: 2026-09-27
 updated: 2026-12-15
 ---
