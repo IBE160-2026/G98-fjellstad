@@ -33,7 +33,7 @@ Fullføre refleksjonsrapporten: del 5–8, harmonisere 2.2 med 4.1, legge inn en
 - Rapporten er komplett i `docs/private/refleksjonsrapport.md`, ca. 4900 ord uten overskrifter, og uten gjenværende maltekst.
 - «Veileder» er byttet ut med «foreleser» gjennomgående. 2.2 og 4.1 beskriver nå begge erfaringen som enkel KI-assistert programmering fra før kurset.
 - Etterarbeid: forbeholdet og merknaden i del 1 er slått sammen, og del 2.3–3.3 er strammet inn. Det er lagt til en erklæring om at KI er brukt som skrivestøtte i rapporten, og kritikken av gjennomføringen i del 8 er fjernet.
-- Endelig ordantall: 4 623 ord med overskrifter og 4 507 uten.
+- Gruppenavnet er endret til «G98-fjellstad: Power Market Insight Platform». Endelig ordantall: 4 626 ord med overskrifter og 4 510 uten.
 - Rapporten er ikke committet (med vilje). Det er lagt en kopi i `C:\Users\tgf\OneDrive\Documents\HiM\refleksjonsrapport.md`.
 
 ### Åpne punkter
