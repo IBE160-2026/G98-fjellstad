@@ -124,3 +124,27 @@ Confirm demo access. Take in the user's extensions to the app-idea document, inc
 
 ### Open items
 - Finalize the brief, resuming Wednesday 2026-12-16: structure and prose review passes on `brief.md` and `addendum.md`, then `bmad-help` for the next workflow (likely PRD).
+
+## 2026-12-15 kl. 18:25 — Truls Gundersen Fjellstad
+
+### Task
+Finish the brief process (Finalize). Then fold in the user's further updates to the idea document: Modules 1 and 2 as complete forecast modules, click-through interactivity, and a Module 5 template portfolio. Commit and push, but hold off on the next BMAD step.
+
+### Plan
+- Memlog audit shared with the user, then the structure and prose review passes from bmad-review on `brief.md` and `addendum.md`, as four parallel subagents that only report findings.
+- Apply the findings, then discuss and apply the new idea-document input with the user.
+
+### Result
+- **Memlog audit:** no gaps. Entries 63 (repo may go private) and 73 (deadline stance) were deliberately left out of the brief.
+- **Review fixes applied:**
+  - Brief: 13 wording fixes; shorter platform paragraph; "forecast accuracy is not a criterion"; delivery stages labelled; news-synthesiser line removed from scope; pointers to the addendum.
+  - Addendum: 24 wording fixes; context and open items now come before the vision modules; the Volue redistribution wording and the as-of rule for the market close fixed; a new table mapping the professor's feedback to the brief's answers.
+- **Not followed:** the user rejected reordering the vision modules by build order, since the order is tentative, so they are back in number order (1, 2, 3, 5, 6).
+- **Modules 1 and 2 renamed** "Short-term forecast module" and "Mid-term forecast module", to be complete modules eventually: all areas, own and external forecasts, and fundamentals views for Module 1. Module 2 works on contract periods, with fundamentals in aggregate. The horizon boundary stays (about 15 days / from W+3).
+- **Interactivity principle** added: click through from figures to contract history, for example from a past outcome in H to C.
+- **Module 5 template portfolio** added: an approximation of Statkraft's Nordic assets, including its share in Skagerrak Energi. Flagged to the user: its shares should come from public sources, since the repo is public.
+- **Who This Serves** now says the work was handed in on 15 December 2026 and development continues.
+- Memlog entries 74–80. Committed as f3c88e1 and pushed with this log.
+
+### Open items
+- Run `bmad-help` and start the next BMAD phase (likely the PRD) when the user says go.
