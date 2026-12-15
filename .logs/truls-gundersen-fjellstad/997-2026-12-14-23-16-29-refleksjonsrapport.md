@@ -18,3 +18,21 @@ Skrive refleksjonsrapporten (del 2 av mappen, 30 %) etter kursets mal, punkt for
 - Avklar med brukeren om setningen i 2.2 om erfaring med GitHub Copilot skal endres, så den ikke motsier 4.1 om agentisk programmering fra jobb.
 - Siste gjennomgang: fjern gjenværende maltekst, sjekk at begrepene er konsistente (veileder/foreleser), stram inn ved behov, fyll inn ordantall og lever rapporten 15.12.
 - Ta en sikkerhetskopi av rapporten. Den er git-ignorert og finnes bare på denne maskinen.
+
+## 2026-12-15 kl. 12:56 — Truls Gundersen Fjellstad
+
+### Oppgave
+Fullføre refleksjonsrapporten: del 5–8, harmonisere 2.2 med 4.1, legge inn en merknad om at repoet vurderes i nyeste versjon, og stramme inn hele dokumentet til 4000–5000 ord.
+
+### Plan
+- Del 5–8 skrevet ut fra brukerens stikkord, som før.
+- En merknad om sen vurdering av repoet lagt inn øverst i del 1 og utdypet i del 8. Den tidligere formuleringen «fått lov» er dempet til «kort informert på e-post, og slik jeg forsto det, var det forståelse».
+- Hele dokumentet gått gjennom: gjentakelser kuttet, balansen mellom delene justert, og en sammenslått punktliste i 3.1 rettet.
+
+### Resultat
+- Rapporten er komplett i `docs/private/refleksjonsrapport.md`, ca. 4900 ord uten overskrifter, og uten gjenværende maltekst.
+- «Veileder» er byttet ut med «foreleser» gjennomgående. 2.2 og 4.1 beskriver nå begge erfaringen som enkel KI-assistert programmering fra før kurset.
+- Rapporten er ikke committet (med vilje).
+
+### Åpne punkter
+- Brukeren leser rapporten en siste gang og leverer den på den eksterne plattformen 15.12.
