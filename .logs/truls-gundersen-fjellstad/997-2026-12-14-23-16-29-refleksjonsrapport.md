@@ -37,4 +37,4 @@ Fullføre refleksjonsrapporten: del 5–8, harmonisere 2.2 med 4.1, legge inn en
 - Rapporten er ikke committet (med vilje). Det er lagt en kopi i `C:\Users\tgf\OneDrive\Documents\HiM\refleksjonsrapport.md`.
 
 ### Åpne punkter
-- Brukeren leser rapporten en siste gang og leverer den på den eksterne plattformen 15.12.
+- Ingen. Brukeren bekreftet kl. 15:55 at rapporten er levert på den eksterne plattformen, og oppdraget er avsluttet.

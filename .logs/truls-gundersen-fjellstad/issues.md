@@ -15,4 +15,4 @@
 - [ ] 2026-12-14 [product-brief-revision-2](998-2026-12-10-23-09-00-product-brief-revision-2.md) — Finalize the brief: structure + prose review passes on brief.md and addendum.md, then bmad-help (resume Wednesday 2026-12-16)
 - [x] 2026-12-14 [refleksjonsrapport](997-2026-12-14-23-16-29-refleksjonsrapport.md) — Fullfør refleksjonsrapporten (del 5–7), siste gjennomgang og levering 15.12 (fil: docs/private/refleksjonsrapport.md) (løst 2026-12-15: skrevet og strammet inn; levering gjenstår)
 - [x] 2026-12-14 [refleksjonsrapport](997-2026-12-14-23-16-29-refleksjonsrapport.md) — Avklar om 2.2 skal endres så den stemmer med 4.1 (erfaring med agentisk programmering) (løst 2026-12-15)
-- [ ] 2026-12-15 [refleksjonsrapport](997-2026-12-14-23-16-29-refleksjonsrapport.md) — Les rapporten en siste gang og lever den på den eksterne plattformen 15.12
+- [x] 2026-12-15 [refleksjonsrapport](997-2026-12-14-23-16-29-refleksjonsrapport.md) — Les rapporten en siste gang og lever den på den eksterne plattformen 15.12 (løst 2026-12-15: levert)
