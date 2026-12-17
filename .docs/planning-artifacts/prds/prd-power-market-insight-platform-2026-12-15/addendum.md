@@ -17,8 +17,8 @@ Series names follow a fixed pattern; other areas are reached by substituting the
 |---|---|---|
 | Realised spot, 15-min | `pri no2 spot €/mwh cet min15 a` | after the move to 15-minute day-ahead resolution |
 | Realised spot, hourly | `pri no2 spot €/mwh cet h a` | before the move; history back to about 2012 |
-| Realised spot, UK (EPEX) | `pri uk spot epex €/mwh cet min30 a` | default for UK: EPEX GB is the EEX settlement basis |
-| Realised spot, UK (N2EX) | `pri uk spot nord-pool €/mwh cet min30 a` | alternative |
+| Realised spot, UK | `pri uk spot epex £/mwh cet h a` | **used**: GBP, hourly EPEX GB day-ahead auction = EEX settlement basis; longer history |
+| (not used) | `pri uk spot epex €/mwh cet min30 a`, `pri uk spot nord-pool €/mwh cet min30 a` | converted to EUR, from newer 30-min auctions |
 | EPAD close, month | `pri no2 base fut epad clo nasdaq €/mwh cet m ca` | |
 | EPAD close, quarter | `pri no2 base fut epad clo nasdaq €/mwh cet q ca` | |
 | EPAD close, year | `pri no2 base fut epad clo nasdaq €/mwh cet y ca` | |
@@ -35,7 +35,7 @@ Series names follow a fixed pattern; other areas are reached by substituting the
 ## To verify once data access is set up
 
 - Whether Volue's `cet` series are DST-aware (CET/CEST). The API documentation only says "CET".
-- UK spot series are in €/MWh at 30-minute resolution, while EEX settles GB futures on the EPEX GB hourly day-ahead auction in GBP. Check that the `epex min30` series matches that basis, and whether a GBP version exists.
+- How far back Volue keeps historical forecast issues, per model and series. This bounds the earliest as-of time and how far back view C can draw the model for long-dated contracts.
 
 ## Research
 
